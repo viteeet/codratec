@@ -6,28 +6,27 @@ export const SITE_WHATSAPP_PHONE = '5521983573881';
 export const SITE_WHATSAPP_DISPLAY = '+55 21 98357-3881';
 export const SITE_WHATSAPP_DEFAULT_TEXT =
   'Olá, quero falar sobre um projeto com a Codratec.';
-export const SITE_EMAIL = 'victor@codratec.com.br';
 
 export const SITE_SERVICES = [
   {
     id: 'software',
     title: 'Desenvolvimento de software',
-    short: 'Sistemas web, aplicações, plataformas e sistemas administrativos.',
-  },
-  {
-    id: 'automacao',
-    title: 'Automação e integrações',
-    short: 'Processos, APIs, fluxos e processamento de dados.',
+    short: 'Sistemas web, plataformas, APIs e aplicações sob medida.',
   },
   {
     id: 'dados',
     title: 'Dados e bancos de dados',
-    short: 'Modelagem, otimização, dashboards, relatórios e ETL.',
+    short: 'Modelagem, integração, estruturação e otimização.',
+  },
+  {
+    id: 'automacao',
+    title: 'Automação e integrações',
+    short: 'Fluxos automatizados, APIs e integração entre ferramentas.',
   },
   {
     id: 'ia',
     title: 'Inteligência artificial',
-    short: 'Agentes, chatbots, atendimento e IA dentro do sistema.',
+    short: 'Agentes inteligentes, chatbots e assistentes empresariais.',
   },
 ] as const;
 

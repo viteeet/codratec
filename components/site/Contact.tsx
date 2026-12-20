@@ -1,7 +1,9 @@
 'use client';
 
 import { FormEvent, useMemo, useState } from 'react';
-import { SITE_EMAIL, SITE_SERVICES, SITE_WHATSAPP_DISPLAY, SITE_WHATSAPP_PHONE } from '@/lib/site';
+import { ArrowUpRight } from 'lucide-react';
+import { Reveal } from '@/components/site/Reveal';
+import { SITE_SERVICES, SITE_WHATSAPP_DISPLAY, SITE_WHATSAPP_PHONE } from '@/lib/site';
 import { getWhatsAppUrl, useWhatsAppUrl } from '@/lib/whatsapp';
 
 type Fields = {
@@ -77,35 +79,34 @@ export function Contact() {
   }
 
   const fieldClass =
-    'mt-1.5 w-full border border-white/15 bg-transparent px-3 py-3 text-base text-white outline-none transition-colors placeholder:text-slate-500 focus:border-sky-400';
+    'mt-1.5 w-full rounded-md border border-white/10 bg-[#070b14] px-3 py-3 text-base text-white outline-none transition-colors placeholder:text-slate-500 focus:border-sky-400';
 
   return (
-    <section id="contato" className="scroll-mt-20 bg-[#0b1220] py-14 sm:py-20">
+    <section id="contato" className="scroll-mt-24 bg-[#070b14] py-16 sm:py-24">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr]">
-        <div>
-          <h2 className="text-3xl font-medium tracking-tight text-white sm:text-5xl">
-            Tem um processo que precisa melhorar?
+        <Reveal>
+          <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">07 — Contato</p>
+          <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+            Vamos transformar sua ideia em uma solução?
           </h2>
           <p className="mt-3 text-base leading-relaxed text-slate-300">
-            Vamos entender sua necessidade e encontrar uma solução tecnológica adequada para o seu
-            negócio.
+            Conte um pouco sobre o desafio da sua empresa. Vamos conversar sobre como a tecnologia
+            pode ajudar.
           </p>
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-flex min-h-12 items-center bg-sky-400 px-5 text-sm font-medium text-slate-950 transition-colors hover:bg-sky-300"
+            className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-md bg-sky-400 px-5 text-sm font-semibold text-slate-950 hover:bg-sky-300"
           >
-            Conversar pelo WhatsApp
+            Chamar no WhatsApp
+            <ArrowUpRight className="h-4 w-4" />
           </a>
-          <p className="mt-3 text-sm text-slate-400">{SITE_WHATSAPP_DISPLAY}</p>
-          <a href={`mailto:${SITE_EMAIL}`} className="mt-2 inline-block text-sm text-sky-300 hover:text-sky-200">
-            {SITE_EMAIL}
-          </a>
-        </div>
+          <p className="mt-3 font-mono text-sm text-slate-400">{SITE_WHATSAPP_DISPLAY}</p>
+        </Reveal>
 
-        <div>
-          <form onSubmit={onSubmit} noValidate>
+        <Reveal delay={0.08}>
+          <form onSubmit={onSubmit} className="rounded-xl border border-white/10 bg-[#0d1728] p-5 sm:p-6" noValidate>
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="text-sm text-slate-300">
                 Nome
@@ -169,7 +170,7 @@ export function Contact() {
             </label>
             <button
               type="submit"
-              className="mt-5 inline-flex min-h-12 w-full items-center justify-center bg-white px-5 text-sm font-medium text-slate-950 hover:bg-slate-100"
+              className="mt-5 inline-flex min-h-12 w-full items-center justify-center rounded-md bg-white px-5 text-sm font-semibold text-slate-950 hover:bg-slate-100"
             >
               Enviar pelo WhatsApp
             </button>
@@ -178,7 +179,7 @@ export function Contact() {
               Abrir WhatsApp com a mensagem preenchida
             </a>
           </form>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

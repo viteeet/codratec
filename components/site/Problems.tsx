@@ -1,55 +1,55 @@
+import { Reveal } from '@/components/site/Reveal';
+
 const PROBLEMS = [
   {
-    problem: 'Processos controlados manualmente.',
-    solution: 'O passo que hoje depende de alguém repetir passa a ter regra, registro e próximo responsável.',
+    problem: 'Processos repetitivos que consomem tempo.',
+    solution: 'Automação das rotinas que hoje dependem de alguém repetir o mesmo passo.',
   },
   {
-    problem: 'Informações espalhadas em diferentes sistemas.',
-    solution: 'Os dados circulam por integração, sem copiar e colar entre ferramentas.',
+    problem: 'Sistemas que não conversam entre si.',
+    solution: 'Integrações e APIs para o dado circular sem planilha no meio do caminho.',
   },
   {
-    problem: 'Retrabalho operacional.',
-    solution: 'A mesma informação é lançada uma vez e reaproveitada no restante do fluxo.',
+    problem: 'Dados desorganizados ou difíceis de acessar.',
+    solution: 'Bancos estruturados, consultas mais rápidas e painéis para decidir com clareza.',
   },
   {
-    problem: 'Falta de integração entre ferramentas.',
-    solution: 'APIs e rotinas ligam o que hoje só conversa por planilha ou mensagem.',
+    problem: 'Atendimento que depende exclusivamente de pessoas.',
+    solution: 'Chatbots e assistentes para o primeiro atendimento, com a equipe no que exige julgamento.',
   },
   {
-    problem: 'Sistemas que não acompanham o crescimento da empresa.',
-    solution: 'O software é ajustado à operação atual e deixa espaço para o próximo processo.',
+    problem: 'Falta de sistemas adequados à operação.',
+    solution: 'Software sob medida, alinhado ao jeito que a empresa realmente trabalha.',
   },
   {
-    problem: 'Atendimento repetitivo.',
-    solution: 'O primeiro contato pode ser automático. A equipe entra quando a decisão não é padrão.',
-  },
-  {
-    problem: 'Dificuldade para visualizar indicadores.',
-    solution: 'Painéis e relatórios mostram o que já está gravado, sem montar a visão na mão.',
+    problem: 'Atividades manuais que poderiam ser automatizadas.',
+    solution: 'Fluxos que disparam sozinhos: aviso, registro, conferência e próximo passo.',
   },
 ] as const;
 
 export function Problems() {
   return (
-    <section id="problemas" className="scroll-mt-20 bg-[#0b1220] py-16 sm:py-24">
+    <section id="problemas" className="scroll-mt-24 bg-[#070b14] py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 className="max-w-3xl text-3xl font-medium tracking-tight text-white sm:text-5xl">
-          Situações que a tecnologia certa consegue destravar.
-        </h2>
+        <Reveal className="max-w-2xl">
+          <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">03 — Problemas</p>
+          <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+            Sua empresa pode funcionar melhor com a tecnologia certa.
+          </h2>
+        </Reveal>
 
-        <div className="mt-12 grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <div className="lg:sticky lg:top-28 lg:self-start">
-            <p className="text-2xl font-medium leading-snug text-white sm:text-3xl">{PROBLEMS[0].problem}</p>
-            <p className="mt-4 max-w-md text-base leading-relaxed text-slate-300">{PROBLEMS[0].solution}</p>
-          </div>
-          <dl className="divide-y divide-white/10 border-y border-white/10">
-            {PROBLEMS.slice(1).map((item) => (
-              <div key={item.problem} className="py-6">
-                <dt className="text-lg text-white">{item.problem}</dt>
-                <dd className="mt-2 text-base leading-relaxed text-slate-300">{item.solution}</dd>
-              </div>
-            ))}
-          </dl>
+        <div className="mt-10 grid gap-4 md:grid-cols-2">
+          {PROBLEMS.map((item, index) => (
+            <Reveal key={item.problem} delay={index * 0.04}>
+              <article className="h-full rounded-xl border border-white/10 bg-[#0d1728] p-5 transition-transform hover:-translate-y-0.5 sm:p-6">
+                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-slate-500">
+                  Situação {String(index + 1).padStart(2, '0')}
+                </p>
+                <h3 className="mt-3 text-lg font-semibold text-white">{item.problem}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-slate-300">{item.solution}</p>
+              </article>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>

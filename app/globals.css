@@ -10,13 +10,7 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5.25rem;
-  }
-
-  @media (max-width: 1023px) {
-    html {
-      scroll-padding-top: 7.75rem;
-    }
+    scroll-padding-top: 6.5rem;
   }
 
   body {
@@ -3744,31 +3738,17 @@ html.dark .rl-wa-ask-card {
   font-family: var(--font-jetbrains), ui-monospace, monospace;
 }
 
-.marketing-shell .site-rise {
-  animation: site-rise 0.45s ease both;
+.marketing-shell .site-hero-copy {
+  animation: site-rise 0.55s ease both;
 }
 
 @keyframes site-rise {
   from {
-    transform: translateY(10px);
+    transform: translateY(12px);
   }
   to {
     transform: translateY(0);
   }
-}
-
-.marketing-shell h1,
-.marketing-shell h2,
-.marketing-shell h3 {
-  text-wrap: balance;
-}
-
-.marketing-shell p {
-  text-wrap: pretty;
-}
-
-body.site-menu-open .site-whatsapp-fab {
-  display: none;
 }
 
 .marketing-shell input,

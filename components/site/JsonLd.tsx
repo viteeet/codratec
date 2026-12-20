@@ -19,7 +19,6 @@ const graph = {
       name: 'CODRATEC',
       url: SITE_URL,
       telephone: '+5521983573881',
-      email: 'victor@codratec.com.br',
       areaServed: 'BR',
       availableLanguage: 'Portuguese',
       description:
@@ -65,7 +64,7 @@ const graph = {
           name: 'Como contratar a Codratec?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'O contato é pelo WhatsApp +55 21 98357-3881, pelo e-mail victor@codratec.com.br ou pelo formulário do site.',
+            text: 'O contato é pelo WhatsApp +55 21 98357-3881 ou pelo formulário do site, que abre uma conversa com os dados do projeto.',
           },
         },
       ],
