@@ -14,15 +14,15 @@ export default function PrivacyPage() {
   return (
     <MarketingShell>
       <Header />
-      <main className="min-h-dvh overflow-x-clip pb-16 pt-[calc(6.5rem+env(safe-area-inset-top))]">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6">
-          <Link href="/" className="text-sm text-slate-400 transition-colors hover:text-sky-300">
+      <main className="min-h-dvh overflow-x-clip pb-12 pt-[calc(5.5rem+env(safe-area-inset-top))]">
+        <div className="site-wrap max-w-3xl">
+          <Link href="/" className="site-muted text-sm transition-colors hover:text-sky-300">
             ← Voltar ao início
           </Link>
-          <h1 className="mt-6 text-3xl font-semibold tracking-tight text-white">Política de Privacidade</h1>
-          <p className="mt-2 text-sm text-slate-400">Última atualização: dezembro de 2026</p>
+          <h1 className="mt-5 text-3xl font-semibold tracking-tight text-white">Política de Privacidade</h1>
+          <p className="site-muted mt-2 text-sm">Última atualização: dezembro de 2026</p>
 
-          <div className="mt-10 space-y-6 text-sm leading-relaxed text-slate-300">
+          <div className="site-copy mt-8 space-y-5 text-sm leading-relaxed">
             <section>
               <h2 className="text-lg font-semibold text-white">1. Responsável</h2>
               <p className="mt-2">
@@ -68,7 +68,7 @@ export default function PrivacyPage() {
                 topo da página.
               </p>
             </section>
-            <p className="border-t border-white/10 pt-6 text-slate-400">
+            <p className="site-muted border-t border-white/10 pt-5">
               Em caso de dúvidas, fale conosco pelo WhatsApp +55 21 98357-3881 ou pelo e-mail
               victor@codratec.com.br.
             </p>

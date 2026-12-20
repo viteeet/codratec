@@ -3,7 +3,7 @@
 import { FormEvent, useMemo, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { Reveal } from '@/components/site/Reveal';
-import { SITE_EMAIL, SITE_SERVICES, SITE_WHATSAPP_DISPLAY, SITE_WHATSAPP_PHONE } from '@/lib/site';
+import { SITE_EMAIL, SITE_SERVICES, SITE_WHATSAPP_DEFAULT_TEXT, SITE_WHATSAPP_DISPLAY, SITE_WHATSAPP_PHONE } from '@/lib/site';
 import { getWhatsAppUrl, useWhatsAppUrl } from '@/lib/whatsapp';
 
 type Fields = {
@@ -39,7 +39,7 @@ function buildMessage(fields: Fields) {
 }
 
 export function Contact() {
-  const whatsappUrl = useWhatsAppUrl();
+  const whatsappUrl = useWhatsAppUrl(SITE_WHATSAPP_PHONE, SITE_WHATSAPP_DEFAULT_TEXT);
   const [fields, setFields] = useState<Fields>(EMPTY);
   const [errors, setErrors] = useState<Partial<Record<keyof Fields, string>>>({});
   const [hint, setHint] = useState<string | null>(null);
@@ -79,39 +79,38 @@ export function Contact() {
   }
 
   const fieldClass =
-    'mt-1.5 w-full rounded-md border border-white/10 bg-[#070b14] px-3 py-3 text-base text-white outline-none transition-colors placeholder:text-slate-500 focus:border-sky-400';
+    'mt-1.5 w-full rounded-md border border-white/20 bg-[#0d1728] px-3 py-3 text-base text-white outline-none transition-colors placeholder:text-slate-400 focus:border-sky-400';
 
   return (
-    <section id="contato" className="scroll-mt-24 bg-[#070b14] py-16 sm:py-24">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr]">
+    <section id="contato" className="site-section bg-[#070b14]">
+      <div className="site-wrap grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
         <Reveal>
           <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">Contato</p>
-          <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+          <h2 className="mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
             Tem um processo que precisa melhorar?
           </h2>
-          <p className="mt-3 text-base leading-relaxed text-slate-300">
-            Vamos entender sua necessidade e encontrar uma solução tecnológica adequada para o seu
-            negócio.
+          <p className="site-copy mt-3 text-base leading-relaxed">
+            Conte o processo que precisa melhorar. A conversa começa pelo WhatsApp.
           </p>
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-md bg-sky-400 px-5 text-sm font-semibold text-slate-950 hover:bg-sky-300"
+            className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-md bg-sky-400 px-5 text-sm font-semibold text-slate-950 hover:bg-sky-300"
           >
             Conversar pelo WhatsApp
             <ArrowUpRight className="h-4 w-4" />
           </a>
-          <p className="mt-3 font-mono text-sm text-slate-400">{SITE_WHATSAPP_DISPLAY}</p>
+          <p className="site-muted mt-3 font-mono text-sm">{SITE_WHATSAPP_DISPLAY}</p>
           <a href={`mailto:${SITE_EMAIL}`} className="mt-2 inline-block text-sm text-sky-300 hover:text-sky-200">
             {SITE_EMAIL}
           </a>
         </Reveal>
 
         <Reveal delay={0.08}>
-          <form onSubmit={onSubmit} className="rounded-xl border border-white/10 bg-[#0d1728] p-5 sm:p-6" noValidate>
+          <form onSubmit={onSubmit} noValidate>
             <div className="grid gap-4 sm:grid-cols-2">
-              <label className="text-sm text-slate-300">
+              <label className="site-copy text-sm">
                 Nome
                 <input
                   className={fieldClass}
@@ -122,7 +121,7 @@ export function Contact() {
                 />
                 {errors.name && <span className="mt-1 block text-xs text-rose-300">{errors.name}</span>}
               </label>
-              <label className="text-sm text-slate-300">
+              <label className="site-copy text-sm">
                 Empresa
                 <input
                   className={fieldClass}
@@ -132,7 +131,7 @@ export function Contact() {
                 />
               </label>
             </div>
-            <label className="mt-4 block text-sm text-slate-300">
+            <label className="site-copy mt-4 block text-sm">
               E-mail
               <input
                 type="email"
@@ -144,7 +143,7 @@ export function Contact() {
               />
               {errors.email && <span className="mt-1 block text-xs text-rose-300">{errors.email}</span>}
             </label>
-            <label className="mt-4 block text-sm text-slate-300">
+            <label className="site-copy mt-4 block text-sm">
               Serviço de interesse
               <select
                 className={fieldClass}
@@ -161,7 +160,7 @@ export function Contact() {
               </select>
               {errors.service && <span className="mt-1 block text-xs text-rose-300">{errors.service}</span>}
             </label>
-            <label className="mt-4 block text-sm text-slate-300">
+            <label className="site-copy mt-4 block text-sm">
               Descrição do projeto
               <textarea
                 className={`${fieldClass} min-h-32 resize-y`}
@@ -177,7 +176,7 @@ export function Contact() {
             >
               Enviar pelo WhatsApp
             </button>
-            {hint && <p className="mt-3 text-sm text-slate-300">{hint}</p>}
+            {hint && <p className="site-copy mt-3 text-sm">{hint}</p>}
             <a href={filledUrl} className="sr-only">
               Abrir WhatsApp com a mensagem preenchida
             </a>

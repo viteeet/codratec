@@ -9,7 +9,7 @@ export function Hero() {
   const whatsappUrl = useWhatsAppUrl(SITE_WHATSAPP_PHONE, SITE_WHATSAPP_DEFAULT_TEXT);
 
   return (
-    <section id="inicio" className="relative overflow-hidden bg-[#070b14] pb-16 pt-[calc(6.5rem+env(safe-area-inset-top))] sm:pb-24">
+    <section id="inicio" className="relative overflow-hidden bg-[#070b14] pb-12 pt-[calc(5.5rem+env(safe-area-inset-top))] sm:pb-14">
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0"
@@ -18,7 +18,7 @@ export function Hero() {
         }}
       />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+      <div className="site-wrap relative grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
         <div className="site-hero-copy">
           <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">
             Codratec Software House
@@ -26,7 +26,7 @@ export function Hero() {
           <h1 className="mt-4 max-w-xl text-[clamp(2.1rem,8vw,4.4rem)] font-semibold leading-[1.05] tracking-tight text-white">
             Software feito para resolver.
           </h1>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
+          <p className="site-copy mt-4 max-w-xl text-base leading-relaxed sm:text-lg">
             Desenvolvemos sistemas, aplicações e automações para processos que hoje dependem de
             planilha, retrabalho ou ferramentas que não conversam.
           </p>

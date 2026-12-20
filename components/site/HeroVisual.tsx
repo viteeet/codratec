@@ -12,7 +12,7 @@ const HUB = { x: 214, y: 148 };
 
 export function HeroVisual() {
   return (
-    <div className="relative mx-auto aspect-[5/4] w-full max-w-lg overflow-hidden rounded-xl border border-white/10 bg-[#0b1322] pb-6">
+    <div className="relative mx-auto aspect-[5/4] w-full max-w-lg">
       <svg viewBox="0 0 428 320" className="relative z-10 h-full w-full" role="img" aria-label="Diagrama de integração entre sistemas, dados, APIs, automação e agentes de IA">
         {NODES.map((node) => (
           <line
@@ -62,7 +62,7 @@ export function HeroVisual() {
           </g>
         ))}
       </svg>
-      <p className="absolute bottom-3 left-4 font-mono text-[11px] text-slate-500">fluxo de integração</p>
+      <p className="site-muted mt-2 font-mono text-[11px]">fluxo de integração</p>
     </div>
   );
 }

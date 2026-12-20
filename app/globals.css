@@ -3729,13 +3729,99 @@ html.dark .rl-wa-ask-card {
 .marketing-shell {
   min-height: 100dvh;
   background: #070b14;
-  color: #e8eef8;
+  color: #f3f6fb;
   color-scheme: dark;
   font-family: var(--font-dm-sans), sans-serif;
 }
 
 .marketing-shell .font-mono {
   font-family: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+.marketing-shell .site-section {
+  scroll-margin-top: 5.5rem;
+  padding-block: 3rem;
+}
+
+.marketing-shell .site-wrap {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 72rem;
+  padding-inline: 1rem;
+}
+
+.marketing-shell .site-copy {
+  color: #e7eef8;
+}
+
+.marketing-shell .site-muted {
+  color: #d3deec;
+}
+
+.marketing-shell .site-header {
+  background: transparent;
+}
+
+.marketing-shell .site-header.is-solid {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(7, 11, 20, 0.94);
+}
+
+@media (min-width: 640px) {
+  .marketing-shell .site-section {
+    padding-block: 3.5rem;
+  }
+
+  .marketing-shell .site-wrap {
+    padding-inline: 1.5rem;
+  }
+}
+
+/* O tema claro do OS não pode escurecer o texto do site público. */
+html.light .marketing-shell {
+  background: #070b14;
+  color: #f3f6fb;
+  color-scheme: dark;
+}
+
+html.light .marketing-shell h1,
+html.light .marketing-shell h2,
+html.light .marketing-shell h3,
+html.light .marketing-shell h4,
+html.light .marketing-shell .text-white,
+html.light .marketing-shell a.text-white,
+html.light .marketing-shell button.text-white {
+  color: #f8fafc !important;
+}
+
+html.light .marketing-shell .text-slate-100,
+html.light .marketing-shell .text-slate-200,
+html.light .marketing-shell .text-slate-300,
+html.light .marketing-shell .site-copy {
+  color: #e7eef8 !important;
+}
+
+html.light .marketing-shell .text-slate-400,
+html.light .marketing-shell .text-slate-500,
+html.light .marketing-shell .site-muted {
+  color: #d3deec !important;
+}
+
+html.light .marketing-shell header.site-header {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  color: #f8fafc !important;
+}
+
+html.light .marketing-shell header.site-header.is-solid {
+  background-color: rgba(7, 11, 20, 0.94) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.light .marketing-shell select,
+html.light .marketing-shell option {
+  background-color: #0d1728 !important;
+  color: #f8fafc !important;
 }
 
 .marketing-shell .site-hero-copy {
@@ -3755,6 +3841,12 @@ html.dark .rl-wa-ask-card {
 .marketing-shell select,
 .marketing-shell textarea {
   font-size: 16px;
+  color: #f8fafc;
+}
+
+.marketing-shell input::placeholder,
+.marketing-shell textarea::placeholder {
+  color: #c5d2e3;
 }
 
 @media (prefers-reduced-motion: reduce) {

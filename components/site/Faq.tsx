@@ -17,19 +17,19 @@ const FAQS = [
 
 export function Faq() {
   return (
-    <section id="duvidas" className="scroll-mt-24 bg-[#0a1220] py-16 sm:py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+    <section id="duvidas" className="site-section bg-[#0a1220]">
+      <div className="site-wrap">
         <Reveal className="max-w-2xl">
           <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">Dúvidas</p>
-          <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+          <h2 className="mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
             Perguntas frequentes
           </h2>
         </Reveal>
-        <div className="mt-8 grid gap-4">
+        <div className="mt-8 divide-y divide-white/10 border-y border-white/10">
           {FAQS.map((item) => (
-            <article key={item.q} className="rounded-xl border border-white/10 bg-[#0d1728] p-5 sm:p-6">
-              <h3 className="text-lg font-semibold text-white">{item.q}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-300">{item.a}</p>
+            <article key={item.q} className="py-4">
+              <h3 className="text-base font-semibold text-white">{item.q}</h3>
+              <p className="site-copy mt-2 text-sm leading-relaxed">{item.a}</p>
             </article>
           ))}
         </div>

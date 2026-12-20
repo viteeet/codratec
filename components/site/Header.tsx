@@ -34,12 +34,8 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 pt-[env(safe-area-inset-top)] transition-colors duration-300 ${
-        open
-          ? 'border-b border-white/10 bg-[#070b14]'
-          : scrolled
-            ? 'border-b border-white/10 bg-[#070b14]/90 backdrop-blur-md'
-            : 'border-b border-transparent bg-transparent'
+      className={`site-header fixed inset-x-0 top-0 z-40 pt-[env(safe-area-inset-top)] transition-colors duration-300 ${
+        open || scrolled ? 'is-solid' : ''
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:h-[4.5rem] sm:px-6">
@@ -55,7 +51,7 @@ export function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-slate-300 transition-colors hover:text-white"
+              className="site-copy text-sm font-medium transition-colors hover:text-white"
             >
               {item.label}
             </a>
