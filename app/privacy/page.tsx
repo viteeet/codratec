@@ -58,7 +58,7 @@ export default function PrivacyPage() {
               <h2 className="text-lg font-semibold text-white">5. Seus direitos</h2>
               <p className="mt-2">
                 Você pode solicitar acesso, correção ou exclusão dos dados que nos forneceu pelo
-                WhatsApp indicado no site.
+                WhatsApp ou pelo e-mail indicados no site.
               </p>
             </section>
             <section>
@@ -69,7 +69,8 @@ export default function PrivacyPage() {
               </p>
             </section>
             <p className="border-t border-white/10 pt-6 text-slate-400">
-              Em caso de dúvidas, fale conosco pelo WhatsApp +55 21 98357-3881.
+              Em caso de dúvidas, fale conosco pelo WhatsApp +55 21 98357-3881 ou pelo e-mail
+              victor@codratec.com.br.
             </p>
           </div>
         </div>

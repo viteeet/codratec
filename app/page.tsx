@@ -8,6 +8,7 @@ import { Footer } from '@/components/site/Footer';
 import { Header } from '@/components/site/Header';
 import { Hero } from '@/components/site/Hero';
 import { JsonLd } from '@/components/site/JsonLd';
+import { MobileJumpNav } from '@/components/site/MobileJumpNav';
 import { Problems } from '@/components/site/Problems';
 import { Process } from '@/components/site/Process';
 import { Services } from '@/components/site/Services';
@@ -32,6 +33,7 @@ export default function HomePage() {
       <main className="overflow-x-clip">
         <ScrollToHash />
         <Hero />
+        <MobileJumpNav />
         <Services />
         <Problems />
         <Process />
