@@ -37,31 +37,23 @@ export function Services() {
   return (
     <section id="servicos" className="site-section bg-[#0a1220]">
       <div className="site-wrap">
-        <Reveal className="max-w-2xl">
+        <Reveal>
           <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">Serviços</p>
           <h2 className="mt-2 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
             Quatro áreas para a operação da empresa.
           </h2>
-          <p className="site-copy mt-3 text-base leading-relaxed">
+          <p className="site-copy mt-3 max-w-2xl text-base leading-relaxed">
             Software sob medida, integração, dados e inteligência artificial, conforme o problema.
           </p>
         </Reveal>
 
-        <div className="mt-8 divide-y divide-white/10 border-y border-white/10">
+        <div className="mt-6 grid gap-x-10 gap-y-6 sm:grid-cols-2">
           {SERVICES.map((service) => (
             <Reveal key={service.title}>
-              <article className="grid gap-3 py-5 sm:grid-cols-[minmax(0,15rem)_1fr] sm:gap-8">
-                <div>
-                  <h3 className="text-lg font-semibold text-white">{service.title}</h3>
-                  <p className="site-copy mt-2 text-sm leading-relaxed">{service.description}</p>
-                </div>
-                <ul className="grid content-start gap-1.5 sm:grid-cols-2">
-                  {service.items.map((item) => (
-                    <li key={item} className="site-copy text-sm">
-                      {item}
-                    </li>
-                  ))}
-                </ul>
+              <article>
+                <h3 className="text-lg font-semibold text-white">{service.title}</h3>
+                <p className="site-copy mt-1.5 text-sm leading-relaxed">{service.description}</p>
+                <p className="site-muted mt-2 text-sm leading-relaxed">{service.items.join(' · ')}</p>
               </article>
             </Reveal>
           ))}
