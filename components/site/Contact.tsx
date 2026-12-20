@@ -3,7 +3,7 @@
 import { FormEvent, useMemo, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { Reveal } from '@/components/site/Reveal';
-import { SITE_SERVICES, SITE_WHATSAPP_DISPLAY, SITE_WHATSAPP_PHONE } from '@/lib/site';
+import { SITE_EMAIL, SITE_SERVICES, SITE_WHATSAPP_DISPLAY, SITE_WHATSAPP_PHONE } from '@/lib/site';
 import { getWhatsAppUrl, useWhatsAppUrl } from '@/lib/whatsapp';
 
 type Fields = {
@@ -85,13 +85,13 @@ export function Contact() {
     <section id="contato" className="scroll-mt-24 bg-[#070b14] py-16 sm:py-24">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr]">
         <Reveal>
-          <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">07 — Contato</p>
+          <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">Contato</p>
           <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-            Vamos transformar sua ideia em uma solução?
+            Tem um processo que precisa melhorar?
           </h2>
           <p className="mt-3 text-base leading-relaxed text-slate-300">
-            Conte um pouco sobre o desafio da sua empresa. Vamos conversar sobre como a tecnologia
-            pode ajudar.
+            Vamos entender sua necessidade e encontrar uma solução tecnológica adequada para o seu
+            negócio.
           </p>
           <a
             href={whatsappUrl}
@@ -99,10 +99,13 @@ export function Contact() {
             rel="noopener noreferrer"
             className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-md bg-sky-400 px-5 text-sm font-semibold text-slate-950 hover:bg-sky-300"
           >
-            Chamar no WhatsApp
+            Conversar pelo WhatsApp
             <ArrowUpRight className="h-4 w-4" />
           </a>
           <p className="mt-3 font-mono text-sm text-slate-400">{SITE_WHATSAPP_DISPLAY}</p>
+          <a href={`mailto:${SITE_EMAIL}`} className="mt-2 inline-block text-sm text-sky-300 hover:text-sky-200">
+            {SITE_EMAIL}
+          </a>
         </Reveal>
 
         <Reveal delay={0.08}>

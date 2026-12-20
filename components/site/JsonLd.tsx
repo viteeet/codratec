@@ -19,6 +19,7 @@ const graph = {
       name: 'CODRATEC',
       url: SITE_URL,
       telephone: '+5521983573881',
+      email: 'victor@codratec.com.br',
       areaServed: 'BR',
       availableLanguage: 'Portuguese',
       description:
@@ -48,23 +49,23 @@ const graph = {
           name: 'O que a Codratec faz?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'A Codratec é uma software house que desenvolve sistemas, organiza dados, automatiza processos e aplica inteligência artificial para resolver problemas reais de empresas.',
+            text: 'Desenvolve sistemas sob medida para empresas: software, dados, integração e automação. Inteligência artificial entra quando resolve um problema concreto.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Quais serviços a Codratec oferece?',
+          name: 'Por onde começa um projeto?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Desenvolvimento de software, dados e bancos de dados, automação e integrações, e inteligência artificial com agentes, chatbots e assistentes empresariais.',
+            text: 'Pela conversa sobre o processo que precisa melhorar. Em seguida alinhamos o que precisa ser construído.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Como contratar a Codratec?',
+          name: 'Como falar com a Codratec?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'O contato é pelo WhatsApp +55 21 98357-3881 ou pelo formulário do site, que abre uma conversa com os dados do projeto.',
+            text: 'Pelo WhatsApp +55 21 98357-3881, pelo e-mail victor@codratec.com.br ou pelo formulário desta página.',
           },
         },
       ],

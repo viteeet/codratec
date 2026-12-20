@@ -67,7 +67,7 @@ export function Header() {
             href="/#contato"
             className="hidden min-h-11 items-center rounded-md bg-sky-400 px-4 text-sm font-semibold text-slate-950 transition-colors hover:bg-sky-300 sm:inline-flex"
           >
-            Fale sobre seu projeto
+            Conversar sobre meu projeto
           </a>
           <button
             type="button"
@@ -110,7 +110,7 @@ export function Header() {
                 onClick={() => setOpen(false)}
                 className="mt-2 inline-flex min-h-12 items-center justify-center rounded-md bg-sky-400 px-4 text-sm font-semibold text-slate-950"
               >
-                Fale sobre seu projeto
+                Conversar sobre meu projeto
               </a>
             </div>
           </motion.nav>

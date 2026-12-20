@@ -2,20 +2,20 @@ import { Reveal } from '@/components/site/Reveal';
 
 const STEPS = [
   {
-    title: 'Entendimento',
-    text: 'Conhecemos o negócio, identificamos os desafios e entendemos os objetivos do projeto.',
+    title: 'Diagnóstico',
+    text: 'Entendimento da necessidade e dos processos.',
   },
   {
     title: 'Planejamento',
-    text: 'Definimos escopo, arquitetura, tecnologias e estratégia de desenvolvimento.',
+    text: 'Definição da arquitetura e do escopo.',
   },
   {
     title: 'Desenvolvimento',
-    text: 'Construímos a solução, realizamos integrações, testes e validações.',
+    text: 'Construção e validação da solução.',
   },
   {
-    title: 'Implantação e evolução',
-    text: 'Colocamos a solução em operação e podemos acompanhar sua evolução e manutenção.',
+    title: 'Evolução',
+    text: 'Suporte, melhorias e novas funcionalidades.',
   },
 ] as const;
 
@@ -24,7 +24,7 @@ export function Process() {
     <section id="processo" className="scroll-mt-24 bg-[#0a1220] py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <Reveal className="max-w-2xl">
-          <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">04 — Processo</p>
+          <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sky-300">Processo</p>
           <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
             Da necessidade à solução.
           </h2>

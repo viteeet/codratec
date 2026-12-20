@@ -3,15 +3,15 @@ import { Reveal } from '@/components/site/Reveal';
 const FAQS = [
   {
     q: 'O que a Codratec faz?',
-    a: 'A Codratec é uma software house que desenvolve sistemas, organiza dados, automatiza processos e aplica inteligência artificial para resolver problemas reais de empresas.',
+    a: 'Desenvolve sistemas sob medida para empresas: software, dados, integração e automação. Inteligência artificial entra quando resolve um problema concreto.',
   },
   {
-    q: 'Quais serviços a Codratec oferece?',
-    a: 'Desenvolvimento de software, dados e bancos de dados, automação e integrações, e inteligência artificial com agentes, chatbots e assistentes empresariais.',
+    q: 'Por onde começa um projeto?',
+    a: 'Pela conversa sobre o processo que precisa melhorar. Em seguida alinhamos o que precisa ser construído.',
   },
   {
-    q: 'Como contratar a Codratec?',
-    a: 'Fale pelo WhatsApp +55 21 98357-3881 ou envie o formulário do site. A conversa começa com o desafio da sua empresa, sem compromisso de um pacote pronto.',
+    q: 'Como falar com a Codratec?',
+    a: 'Pelo WhatsApp +55 21 98357-3881, pelo e-mail victor@codratec.com.br ou pelo formulário desta página.',
   },
 ] as const;
 

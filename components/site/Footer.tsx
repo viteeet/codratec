@@ -1,6 +1,12 @@
 import Link from 'next/link';
 import { CodratecLogo } from '@/components/CodratecLogo';
-import { SITE_NAV, SITE_SERVICES, SITE_WHATSAPP_DISPLAY, SITE_WHATSAPP_PHONE } from '@/lib/site';
+import {
+  SITE_EMAIL,
+  SITE_NAV,
+  SITE_SERVICES,
+  SITE_WHATSAPP_DISPLAY,
+  SITE_WHATSAPP_PHONE,
+} from '@/lib/site';
 
 export function Footer() {
   return (
@@ -44,6 +50,9 @@ export function Footer() {
             className="mt-4 inline-block text-sm text-sky-300 hover:text-sky-200"
           >
             WhatsApp {SITE_WHATSAPP_DISPLAY}
+          </a>
+          <a href={`mailto:${SITE_EMAIL}`} className="mt-2 block text-sm text-slate-400 hover:text-white">
+            {SITE_EMAIL}
           </a>
         </div>
       </div>
