@@ -2,7 +2,7 @@
 
 O repositório tem duas aplicações no mesmo Next.js:
 
-1. **Site institucional** (`/`, `/privacy`): página pública da Codratec, em português, inglês e espanhol.
+1. **Site institucional** (`/`, `/privacy`): página pública da Codratec, em português.
 2. **Codratec OS** (`/dashboard`, `/leads`, ...): painel interno para captar leads, fazer orçamentos e tocar projetos.
 
 | Documento | O que tem |

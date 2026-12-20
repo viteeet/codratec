@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
-import { Inter, Space_Grotesk } from 'next/font/google';
+import { DM_Sans, Inter, JetBrains_Mono, Space_Grotesk } from 'next/font/google';
 import './globals.css';
 import { Providers } from '@/components/Providers';
 import { PwaRegister } from '@/components/PwaRegister';
+import { SITE_URL } from '@/lib/site';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -16,24 +17,50 @@ const spaceGrotesk = Space_Grotesk({
   display: 'swap',
 });
 
-const SITE_TITLE = 'CODRATEC — Software House';
-const SITE_DESCRIPTION = 'CODRATEC é uma software house. Desenvolvimento de apps e automações.';
+const dmSans = DM_Sans({
+  subsets: ['latin'],
+  variable: '--font-dm-sans',
+  display: 'swap',
+});
+
+const jetbrains = JetBrains_Mono({
+  subsets: ['latin'],
+  variable: '--font-jetbrains',
+  display: 'swap',
+});
+
+const SITE_TITLE = 'Codratec | Software House — sistemas, automação e IA';
+const SITE_DESCRIPTION =
+  'Software house para desenvolvimento de sistemas personalizados, banco de dados, automação empresarial, integração de sistemas e inteligência artificial para empresas.';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://codratec.com'),
+  metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: '/',
+  },
   title: {
     default: SITE_TITLE,
     template: '%s | CODRATEC',
   },
   description: SITE_DESCRIPTION,
-  keywords: ['CODRATEC', 'software house', 'desenvolvimento de apps', 'automações'],
-  authors: [{ name: 'Victor Hugo' }],
+  keywords: [
+    'software house',
+    'desenvolvimento de software',
+    'sistemas personalizados',
+    'automação empresarial',
+    'inteligência artificial para empresas',
+    'agentes de IA',
+    'chatbots empresariais',
+    'desenvolvimento de sistemas',
+    'integração de sistemas',
+    'banco de dados',
+  ],
+  authors: [{ name: 'CODRATEC' }],
   creator: 'CODRATEC',
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
-    alternateLocale: ['en_US', 'es_ES'],
-    url: 'https://codratec.com',
+    url: SITE_URL,
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     siteName: 'CODRATEC',
@@ -42,7 +69,6 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    creator: '@codratec',
   },
   robots: {
     index: true,
@@ -80,10 +106,7 @@ export const viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#0f172a' },
-    { media: '(prefers-color-scheme: dark)', color: '#0f172a' },
-  ],
+  themeColor: '#070b14',
 };
 
 export default function RootLayout({
@@ -92,7 +115,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html suppressHydrationWarning>
+    <html lang="pt-BR" suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
@@ -101,34 +124,8 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${inter.variable} ${spaceGrotesk.variable} font-sans antialiased bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100`}
+        className={`${inter.variable} ${spaceGrotesk.variable} ${dmSans.variable} ${jetbrains.variable} font-sans antialiased bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100`}
       >
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              '@context': 'https://schema.org',
-              '@type': 'Organization',
-              name: 'CODRATEC',
-              description: SITE_DESCRIPTION,
-              url: 'https://codratec.com',
-              email: 'victor@codratec.com.br',
-              telephone: '+5521983573881',
-              sameAs: [
-                'https://github.com/viteeet',
-                'https://br.linkedin.com/in/victor-hugo-8785451b9',
-                'https://www.instagram.com/codratec/',
-              ],
-              knowsAbout: [
-                'Software house',
-                'Desenvolvimento de apps',
-                'Automações',
-                'Inteligência artificial integrada',
-                'Extensão de navegador',
-              ],
-            }),
-          }}
-        />
         <Providers>
           <PwaRegister />
           {children}
@@ -137,4 +134,3 @@ export default function RootLayout({
     </html>
   );
 }
-

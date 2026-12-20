@@ -10,6 +10,7 @@
 
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 6.5rem;
   }
 
   body {
@@ -3727,9 +3728,44 @@ html.dark .rl-wa-ask-card {
 
 .marketing-shell {
   min-height: 100dvh;
-  background: #ffffff;
-  color: #0f172a;
-  color-scheme: light;
+  background: #070b14;
+  color: #e8eef8;
+  color-scheme: dark;
+  font-family: var(--font-dm-sans), sans-serif;
+}
+
+.marketing-shell .font-mono {
+  font-family: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+.marketing-shell .site-hero-copy {
+  animation: site-rise 0.55s ease both;
+}
+
+@keyframes site-rise {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.marketing-shell input,
+.marketing-shell select,
+.marketing-shell textarea {
+  font-size: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marketing-shell *,
+  .marketing-shell *::before,
+  .marketing-shell *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 .os-icon-btn {

@@ -1,6 +1,6 @@
 # CODRATEC — Software House
 
-Site institucional da CODRATEC, desenvolvido com Next.js 14, App Router, TypeScript, Tailwind CSS e i18n (português/inglês/espanhol).
+Site institucional da CODRATEC, desenvolvido com Next.js 14, App Router, TypeScript e Tailwind CSS. O mesmo repositório também contém o Codratec OS.
 
 ## Características
 
@@ -11,7 +11,7 @@ Site institucional da CODRATEC, desenvolvido com Next.js 14, App Router, TypeScr
 - ✅ Animações com Framer Motion
 - ✅ Carrossel com Swiper
 - ✅ SEO otimizado (metadata, OG image dinâmica, JSON-LD, sitemap)
-- ✅ i18n — português, inglês e espanhol
+- ✅ Conteúdo em português do Brasil
 - ✅ Responsivo e mobile-first
 - ✅ Botão flutuante do WhatsApp
 - ✅ Acessibilidade (ARIA labels, contraste adequado)

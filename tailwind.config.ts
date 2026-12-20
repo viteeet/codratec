@@ -21,6 +21,8 @@ const config: Config = {
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],
         display: ["var(--font-space-grotesk)", "sans-serif"],
+        marketing: ["var(--font-dm-sans)", "sans-serif"],
+        mono: ["var(--font-jetbrains)", "ui-monospace", "monospace"],
       },
       animation: {
         "gradient": "gradient 8s linear infinite",

@@ -29,7 +29,8 @@ lib/permissions/              papéis e módulos visíveis no menu
 components/os/                telas e modais do painel
 components/os/leads/          partes da tela de leads (filtros, tabela, kanban, dash)
 components/ui/                Modal, FormError, useConfirm, useToast
-components/*.tsx              seções do site institucional
+components/site/              seções do site institucional
+components/*.tsx              peças compartilhadas do site (logo, shell)
 supabase/migrations/          SQL numerado; rodado à mão no SQL Editor
 types/database.ts, rows.ts    tipos das linhas (parciais; ver "Tipos" abaixo)
 ```
