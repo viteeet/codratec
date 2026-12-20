@@ -31,11 +31,10 @@ export function Process() {
         </Reveal>
 
         <ol className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {STEPS.map((step, index) => (
+          {STEPS.map((step) => (
             <Reveal key={step.title}>
               <li>
-                <span className="font-mono text-sm text-sky-300">{String(index + 1).padStart(2, '0')}</span>
-                <h3 className="mt-2 text-lg font-semibold text-white">{step.title}</h3>
+                <h3 className="text-lg font-semibold text-white">{step.title}</h3>
                 <p className="site-copy mt-2 text-sm leading-relaxed">{step.text}</p>
               </li>
             </Reveal>
